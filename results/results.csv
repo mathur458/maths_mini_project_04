@@ -1,0 +1,6 @@
+image,size,k,values_stored,values_original,compression_ratio,storage_saved_%,error_%
+photo1.jpg,400x225,64,40064,90000,2.25,55.5,4.95
+photo2.jpg,400x225,53,33178,90000,2.71,63.1,4.96
+photo3.jpg,400x225,73,45698,90000,1.97,49.2,4.96
+photo4.jpg,400x225,71,44446,90000,2.02,50.6,4.96
+photo5.jpg,400x225,55,34430,90000,2.61,61.7,4.95
